@@ -12,7 +12,7 @@ require (
 	github.com/tdewolff/parse/v2 v2.8.1
 	golang.org/x/image v0.41.0
 	golang.org/x/term v0.39.0
-	golang.org/x/text v0.37.0
+	golang.org/x/text v0.39.0
 )
 
 require (
